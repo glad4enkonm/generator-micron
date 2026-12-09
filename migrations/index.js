@@ -1,4 +1,4 @@
-const Generator = require("yeoman-generator")
+const Generator = require("yeoman-generator").default
 const sql = require("../common/sql")
 const fs = require('fs')
 const {pad} = require("../common/naming");

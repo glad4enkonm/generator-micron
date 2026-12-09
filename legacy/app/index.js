@@ -1,4 +1,4 @@
-  const Generator = require('yeoman-generator');
+  const Generator = require('yeoman-generator').default;
 const _ = require('lodash');
 const yosay = require('yosay');
 const chalk = require('chalk');

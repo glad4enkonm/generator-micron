@@ -1,4 +1,4 @@
-const Generator = require('yeoman-generator');
+const Generator = require('yeoman-generator').default;
 const _ = require('lodash');
 const dotnet = require('../helper/dotnet');
 const proto = require('../mapping/proto');

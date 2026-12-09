@@ -1,4 +1,4 @@
-const Generator = require("yeoman-generator");
+const Generator = require("yeoman-generator").default;
 
 
 module.exports = class extends Generator {
